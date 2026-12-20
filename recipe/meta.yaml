@@ -3,7 +3,7 @@
 
 package:
   name: r-alpaca
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f3723317db5e307ae0043ac2954926b620f6ecfcb2ba34cc84704b9571fe2c2b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
